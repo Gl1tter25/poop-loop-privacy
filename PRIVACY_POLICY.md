@@ -1,9 +1,10 @@
 # Poop Loop Privacy Policy
 
 **Publisher:** Glitter, Hong Kong  
+**Authors:** Glitter and Ezra<br>
 **Effective date:** 21 July 2026  
 **Last updated:** 21 July 2026  
-**Contact:** williamfan12138@gmail.com
+**Contacts:** williamfan12138@gmail.com; zjh020608@gmail.com
 
 Poop Loop is designed to keep user-entered bowel health records on the user's device. This Privacy Policy explains that local processing and the limited information handled by Google AdMob for advertising.
 
@@ -109,5 +110,8 @@ We may update this Privacy Policy when the App, legal requirements, or third-par
 **Glitter**  
 Hong Kong  
 Email: [williamfan12138@gmail.com](mailto:williamfan12138@gmail.com)
+
+**Ezra**<br>
+Email: [zjh020608@gmail.com](mailto:zjh020608@gmail.com)
 
 Please include “Poop Loop Privacy” in the subject line so we can identify your request.
